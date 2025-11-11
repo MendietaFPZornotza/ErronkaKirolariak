@@ -2,6 +2,7 @@ package base;
 import java.io.*;
 import java.util.*;
 
+
 /**
  * KIROLARIEN KUDEAKETA - Euskal azterketa eredua
  *
@@ -11,6 +12,7 @@ import java.util.*;
  * eta erabiltzailearen aukeren arabera emaitzak erakutsi.
  *
  * Fitxategia: KirolarienDatuak.csv (banatzaile: ';')
+ * Aldaketa
  *
  */
 
